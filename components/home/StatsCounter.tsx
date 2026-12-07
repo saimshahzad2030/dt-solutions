@@ -53,7 +53,7 @@ export function StatsCounter() {
                     Core Business Verticals
                   </span>
                   <span className="text-xs text-muted block mt-0.5">
-                    Government, FinTech, Enterprise, Platforms &amp; Security
+                    Public Sector, FinTech, Enterprise, Platforms &amp; Security
                   </span>
                 </div>
               </div>
@@ -74,7 +74,7 @@ export function StatsCounter() {
               {/* Image 1 - Top Left */}
               <div className="relative h-48 sm:h-56 rounded-2xl overflow-hidden shadow-md">
                 <Image
-                  src="/editech/4.jpg"
+                  src="/editech/sec-1.jpg"
                   alt="Engineering team collaboration"
                   fill
                   className="object-cover"
@@ -84,7 +84,7 @@ export function StatsCounter() {
               {/* Image 2 - Top Right */}
               <div className="relative h-48 sm:h-56 rounded-2xl overflow-hidden shadow-md mt-6">
                 <Image
-                  src="/editech/h1-banner02.jpg"
+                  src="/editech/sec-2.jpg"
                   alt="Software systems architecture"
                   fill
                   className="object-cover"
@@ -94,7 +94,7 @@ export function StatsCounter() {
               {/* Image 3 - Bottom Left */}
               <div className="relative h-48 sm:h-56 rounded-2xl overflow-hidden shadow-md -mt-6">
                 <Image
-                  src="/editech/5.png"
+                  src="/editech/sec-3.png"
                   alt="Operational delivery management"
                   fill
                   className="object-cover"
@@ -104,7 +104,7 @@ export function StatsCounter() {
               {/* Image 4 - Bottom Right */}
               <div className="relative h-48 sm:h-56 rounded-2xl overflow-hidden shadow-md">
                 <Image
-                  src="/editech/6.png"
+                  src="/editech/sec-4.png"
                   alt="Technical architecture review"
                   fill
                   className="object-cover"

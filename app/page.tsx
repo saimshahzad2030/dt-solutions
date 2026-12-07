@@ -22,7 +22,7 @@ export default function HomePage() {
       <ServiceCards />
 
       {/* 3. Flagship Project Prominence: B-Pay – Government of Balochistan */}
-      <FlagshipShowcase />
+      {/* <FlagshipShowcase /> */}
 
       {/* 4. About DT Solutions */}
       <AboutIntro />

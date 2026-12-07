@@ -8,7 +8,7 @@ export interface DeliveryCapability {
 export const deliveryCapabilities: DeliveryCapability[] = [
   {
     id: "cap-1",
-    title: "Government Digital Transformation",
+    title: "Public Sector Digital Transformation",
     category: "Public Sector",
     description:
       "End-to-end digital tax, levy, challan, and citizen service platforms engineered for multi-department governance and transparent reporting.",
@@ -42,5 +42,5 @@ export const engineeringPerspective = {
   statement:
     "Public-sector platforms and financial infrastructure leave no room for guesswork. Our engineering practice prioritises clear requirements, auditable workflows, secure integration boundaries, and maintainable architectures that organisations can operate with confidence.",
   attributionTitle: "DT Solutions Engineering Practice",
-  attributionSubtitle: "Government Technology, Payment Infrastructure & Enterprise Systems",
+  attributionSubtitle: "Public Sector Technology, Payment Infrastructure & Enterprise Systems",
 };

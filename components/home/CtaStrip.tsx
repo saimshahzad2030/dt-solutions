@@ -13,7 +13,7 @@ export function CtaStrip() {
               Enterprise &amp; Public-Sector Delivery
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-white leading-tight">
-              Planning a Digital Payment, Government, or Enterprise Platform?
+              Planning a Digital Payment, Public-Sector, or Enterprise Platform?
             </h2>
           </div>
 

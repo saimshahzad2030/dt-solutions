@@ -29,7 +29,7 @@ export function TopBar() {
           <div className="flex items-center space-x-4">
             <div className="flex items-center gap-1.5 text-slate-300 bg-white/5 px-3 py-0.5 rounded-full border border-white/10 text-[11px] font-medium">
               <span className="w-1.5 h-1.5 rounded-full bg-[#ee6196]" />
-              <span>Government Tech · FinTech · Enterprise Systems</span>
+              <span>Civic Tech · FinTech · Enterprise Systems</span>
             </div>
 
             <div className="flex items-center space-x-3 pl-4 border-l border-white/10">

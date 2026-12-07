@@ -3,7 +3,7 @@ export interface PortfolioItem {
   slug: string;
   title: string;
   subtitle?: string;
-  category: "Government Technology" | "Payment Infrastructure" | "Enterprise Platforms";
+  category: "Public Sector Technology" | "Payment Infrastructure" | "Enterprise Platforms";
   badge: string;
   client: string;
   isAnonymised?: boolean;
@@ -35,7 +35,7 @@ export const portfolioData: PortfolioItem[] = [
     slug: "B-Pay-balochistan",
     title: "B-Pay – Government of Balochistan",
     subtitle: "Provincial Digital Payment & Revenue Collection Platform",
-    category: "Government Technology",
+    category: "Public Sector Technology",
     badge: "Flagship Initiative",
     client: "Government of Balochistan (in collaboration with PayFast)",
     isAnonymised: false,
@@ -44,13 +44,13 @@ export const portfolioData: PortfolioItem[] = [
     status: "Active Delivery",
     featured: true,
     shortDesc:
-      "DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of government taxes, fees, levies, challans and other public-sector payments across Balochistan.",
+      "DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of provincial taxes, fees, levies, challans, and other public-sector payments across Balochistan.",
     fullDesc:
-      "DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of government taxes, fees, levies, challans and other public-sector payments across Balochistan. The platform establishes a unified digital alternative to manual cash counters, connecting public-sector departments, citizen channels, and regulated payment gateway processing into a structured, auditable ecosystem.",
+      "DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of provincial taxes, fees, levies, challans, and other public-sector payments across Balochistan. The platform establishes a unified digital alternative to manual cash counters, connecting public-sector departments, citizen channels, and regulated payment gateway processing into a structured, auditable ecosystem.",
     challenge:
       "Traditional manual cash-based collection of provincial taxes, fees, levies, and challans creates administrative overhead for departments, queues and physical travel for citizens, and fragmented manual reconciliation across branches.",
     approach:
-      "B-Pay is architected with a clear separation of platform engineering and regulated payment processing. DT Solutions leads technology development, citizen-facing mobile application delivery, government department integrations, digital tax and fee collection modules, administrative dashboards, and reconciliation capabilities, while PayFast provides payment gateway infrastructure, banking and payment channel connectivity, and gateway transaction processing.",
+      "B-Pay is architected with a clear separation of platform engineering and regulated payment processing. DT Solutions leads technology development, citizen-facing mobile application delivery, departmental integrations, digital tax and fee collection modules, administrative dashboards, and reconciliation capabilities, while PayFast provides payment gateway infrastructure, banking and payment channel connectivity, and gateway transaction processing.",
     outcome:
       "Establishes a scalable provincial foundation for transparent digital public-sector revenue collection, structured transaction tracking, and departmental reporting as participating departments and payment services are onboarded in phases.",
     highlights: [
@@ -63,7 +63,7 @@ export const portfolioData: PortfolioItem[] = [
       "Core digital payment platform architecture and platform management",
       "Citizen-facing mobile application for digital public-sector payments",
       "Digital tax, fee, levy, and challan collection modules",
-      "Government department integration interfaces",
+      "Departmental integration interfaces",
       "Administrative dashboards and departmental reporting",
       "Transaction tracking and reconciliation capabilities",
     ],
@@ -76,7 +76,7 @@ export const portfolioData: PortfolioItem[] = [
       dtSolutions: [
         "Technology development and platform management",
         "Citizen-facing mobile application",
-        "Government department integrations",
+        "Departmental integrations",
         "Digital tax and fee collection modules",
         "Administrative dashboards and reporting",
         "Transaction tracking and reconciliation capabilities",
@@ -104,10 +104,10 @@ export const portfolioData: PortfolioItem[] = [
   {
     id: "institutional-digitization",
     slug: "institutional-digitization",
-    title: "Government Digitisation & E-Filing Workflows",
+    title: "Institutional Digitisation & E-Filing Workflows",
     subtitle: "Public-Sector Workflow Modernisation",
-    category: "Government Technology",
-    badge: "Government Digitisation",
+    category: "Public Sector Technology",
+    badge: "Institutional Digitisation",
     client: "Anonymised Public-Sector Engagement (Confidential)",
     isAnonymised: true,
     coverage: "Multi-Department Institutional Scope",
@@ -126,7 +126,7 @@ export const portfolioData: PortfolioItem[] = [
       "Delivered a structured digital workflow foundation that centralises case records, clarifies approval ownership across roles, and provides auditable activity logs for institutional governance.",
     highlights: [
       { label: "Engagement", value: "Anonymised (Confidential)" },
-      { label: "Focus", value: "E-Government Workflows" },
+      { label: "Focus", value: "Public-Sector Workflows" },
       { label: "Governance", value: "RBAC & Audit Trails" },
       { label: "Delivery", value: "Web Portal & Admin" },
     ],
@@ -257,7 +257,7 @@ export const portfolioData: PortfolioItem[] = [
 
 export const portfolioCategories = [
   "All",
-  "Government Technology",
+  "Public Sector Technology",
   "Payment Infrastructure",
   "Enterprise Platforms",
 ];

@@ -19,7 +19,7 @@ import { motionProps } from "@/components/motion";
 export const metadata: Metadata = {
   title: "Contact Us | Start a Conversation",
   description:
-    "Connect with DT Solutions regarding government digital transformation, FinTech payment infrastructure, enterprise software, partnerships, or general inquiries.",
+    "Connect with DT Solutions regarding public-sector digital transformation, FinTech payment infrastructure, enterprise software, partnerships, or general inquiries.",
   alternates: {
     canonical: "https://dtsolutions.pk/contact",
   },
@@ -58,8 +58,8 @@ export default function ContactPage() {
   const inquiryTracks = [
     {
       icon: Landmark,
-      title: "Government & Public Sector",
-      desc: "Provincial tax, fee, challan, and e-government digitalisation initiatives.",
+      title: "Public Sector & Institutions",
+      desc: "Provincial tax, fee, challan, and digital public-service initiatives.",
     },
     {
       icon: CreditCard,
@@ -88,7 +88,7 @@ export default function ContactPage() {
       <Breadcrumb
         items={[{ label: "Contact Us" }]}
         title="Connect With DT Solutions"
-        description="Reach out for government digital transformation, FinTech payment infrastructure, enterprise software projects, strategic partnerships, or general inquiries."
+        description="Reach out for public-sector digital transformation, FinTech payment infrastructure, enterprise software projects, strategic partnerships, or general inquiries."
       />
 
       <section className="py-20 lg:py-28 bg-white">

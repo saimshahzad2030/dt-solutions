@@ -26,16 +26,16 @@ const roboto = Roboto({
 export const metadata: Metadata = {
   metadataBase: new URL("https://dtsolutions.pk"),
   title: {
-    default: "DT Solutions | Government Digital Transformation, FinTech & Enterprise Technology",
+    default: "DT Solutions | Public Sector Digital Transformation, FinTech & Enterprise Technology",
     template: "%s | DT Solutions",
   },
   description:
-    "DT Solutions delivers enterprise technology, digital payment infrastructure and government transformation platforms that simplify complex operations and enable scalable digital services.",
+    "DT Solutions delivers enterprise technology, digital payment infrastructure and public-sector transformation platforms that simplify complex operations and enable scalable digital services.",
   applicationName: companyData.legalName,
   keywords: [
     "DT Solutions",
     "dtsolutions.pk",
-    "government digital transformation",
+    "public-sector digital transformation",
     "B-Pay Balochistan",
     "FinTech payment infrastructure",
     "Raast 1LINK 1BILL integration",
@@ -60,14 +60,14 @@ export const metadata: Metadata = {
     url: "https://dtsolutions.pk",
     title: "DT Solutions | Powering Digital Transformation Through Technology & Innovation",
     description:
-      "DT Solutions delivers enterprise technology, digital payment infrastructure and government transformation platforms that simplify complex operations and enable scalable digital services.",
+      "DT Solutions delivers enterprise technology, digital payment infrastructure and public-sector transformation platforms that simplify complex operations and enable scalable digital services.",
     siteName: companyData.legalName,
     images: [
       {
         url: "/images/orbit-glass.jpg",
         width: 1200,
         height: 630,
-        alt: "DT Solutions - Government Technology, FinTech & Enterprise Systems",
+        alt: "DT Solutions - Public Sector Technology, FinTech & Enterprise Systems",
       },
     ],
   },
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "DT Solutions | Powering Digital Transformation Through Technology & Innovation",
     description:
-      "DT Solutions delivers enterprise technology, digital payment infrastructure and government transformation platforms that simplify complex operations and enable scalable digital services.",
+      "DT Solutions delivers enterprise technology, digital payment infrastructure and public-sector transformation platforms that simplify complex operations and enable scalable digital services.",
     images: ["/images/orbit-glass.jpg"],
   },
   icons: {

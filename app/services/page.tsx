@@ -11,7 +11,7 @@ import { motionProps, staggerProps } from "@/components/motion";
 export const metadata: Metadata = {
   title: "Solutions | Five Core Business Verticals",
   description:
-    "Explore DT Solutions' five business verticals: Government Digital Transformation, FinTech & Payment Infrastructure, Enterprise Software Solutions, Digital Platforms & Applications, and Technology Infrastructure & Security.",
+    "Explore DT Solutions' five business verticals: Public Sector Digital Transformation, FinTech & Payment Infrastructure, Enterprise Software Solutions, Digital Platforms & Applications, and Technology Infrastructure & Security.",
   alternates: {
     canonical: "https://dtsolutions.pk/services",
   },
@@ -23,7 +23,7 @@ export default function ServicesPage() {
       <Breadcrumb
         items={[{ label: "Solutions" }]}
         title="Five Core Technology & Digital Transformation Verticals"
-        description="Enterprise technology, digital payment infrastructure, and government transformation platforms engineered for institutional clarity and scalable delivery."
+        description="Enterprise technology, digital payment infrastructure, and public-sector transformation platforms engineered for institutional clarity and scalable delivery."
       />
 
       {/* Main Verticals List */}

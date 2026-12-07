@@ -18,7 +18,7 @@ export const companyData: CompanyInfo = {
   legalName: "DT SOLUTIONS (PRIVATE) LIMITED",
   tagline: "Powering Digital Transformation Through Technology & Innovation",
   description:
-    "DT Solutions delivers enterprise technology, digital payment infrastructure and government transformation platforms that simplify complex operations and enable scalable digital services.",
+    "DT Solutions delivers enterprise technology, digital payment infrastructure and public-sector transformation platforms that simplify complex operations and enable scalable digital services.",
   email: "info@dtsolutions.pk",
   country: "PK",
   operatingHours: "Monday to Saturday (10:00 AM to 7:00 PM PKT)",
@@ -28,7 +28,7 @@ export const companyData: CompanyInfo = {
 };
 
 export const focusAreas = [
-  "Government Technology",
+  "Public Sector Technology",
   "FinTech Infrastructure",
   "Enterprise Solutions",
   "Digital Platforms",

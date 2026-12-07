@@ -7,9 +7,9 @@ import { motionProps, staggerProps } from "@/components/motion";
 
 export function LatestBlog() {
   const blogImages = [
-    { slug: "when-an-enterprise-actually-needs-custom-software", img: "/editech/1.jpg" },
-    { slug: "how-structured-workflows-reduce-response-delays", img: "/editech/2.jpg" },
-    { slug: "dashboards-that-owners-actually-keep-checking", img: "/editech/3.jpg" },
+    { slug: "when-an-enterprise-actually-needs-custom-software", img: "/editech/software.jpg" },
+    { slug: "how-structured-workflows-reduce-response-delays", img: "/editech/civic.jpg" },
+    { slug: "dashboards-that-owners-actually-keep-checking", img: "/editech/dashboard.jpg" },
   ];
 
   const posts = blogPosts.slice(0, 3);

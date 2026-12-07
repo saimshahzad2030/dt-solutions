@@ -4,11 +4,11 @@ export interface BlogPost {
   title: string;
   excerpt: string;
   category:
-    | "Government Tech"
-    | "FinTech & Payments"
-    | "Enterprise Software"
-    | "Digital Platforms"
-    | "Security & Engineering";
+  | "Civic Tech"
+  | "FinTech & Payments"
+  | "Enterprise Software"
+  | "Digital Platforms"
+  | "Security & Engineering";
   readTime: string;
   publishDate: string;
   isoDate: string;
@@ -55,17 +55,17 @@ export const blogPosts: BlogPost[] = [
     title: "Modernising Public-Sector Revenue Collection Through Digital Payment Rails",
     excerpt:
       "How transitioning from manual cash counters to integrated digital challan, Raast, 1LINK, and 1BILL workflows improves transparency and citizen convenience.",
-    category: "Government Tech",
+    category: "Civic Tech",
     readTime: "5 min read",
     publishDate: "October 2026",
     isoDate: "2026-10-02",
     author: {
       name: "DT Solutions Engineering",
-      role: "Government Technology",
+      role: "Public Sector Technology",
     },
     featured: false,
     content: [
-      "Manual cash-based collection of provincial taxes, levies, vehicle tokens, and government challans places a heavy administrative burden on both public departments and citizens. Paper receipts require manual reconciliation across branches, creating reporting delays and limited visibility for finance leadership.",
+      "Manual cash-based collection of provincial taxes, levies, vehicle tokens, and public-sector challans places a heavy administrative burden on both public departments and citizens. Paper receipts require manual reconciliation across branches, creating reporting delays and limited visibility for finance leadership.",
       "Digital payment transformation replaces physical counter dependencies with structured digital challan generation and multi-channel payment connectivity. By integrating departmental fee engines with national payment rails such as Raast, 1LINK, and 1BILL through licensed payment gateway infrastructure, citizens can complete payments via mobile banking, wallets, and bank channels.",
       "Equally important is the administrative layer: department-level dashboards, tamper-evident audit logs, and automated settlement reconciliation allow public authorities to monitor collections accurately while maintaining strict accountability across every transaction.",
     ],
@@ -93,7 +93,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "Many business intelligence dashboards look impressive during initial demonstrations but lose adoption because they surface vanity charts rather than actionable operational indicators.",
       "An effective executive or departmental dashboard focuses on a concise set of decision-critical figures: revenue collection progress, pending approvals, reconciliation exceptions, departmental throughput, and system health.",
-      "When designing enterprise and government dashboards, every visual indicator should tie directly to a clear operational review or action. Role-based access controls ensure each stakeholder sees the exact scope relevant to their mandate without unnecessary clutter.",
+      "When designing enterprise and institutional dashboards, every visual indicator should tie directly to a clear operational review or action. Role-based access controls ensure each stakeholder sees the exact scope relevant to their mandate without unnecessary clutter.",
     ],
     takeaways: [
       "Focus executive dashboards on a concise set of decision-critical operational and financial indicators.",
@@ -143,7 +143,7 @@ export const blogPosts: BlogPost[] = [
     },
     featured: false,
     content: [
-      "Platforms serving government agencies, financial institutions, and large enterprises must treat security as a core architectural layer from day one rather than a post-launch checklist.",
+      "Platforms serving public institutions, financial institutions, and large enterprises must treat security as a core architectural layer from day one rather than a post-launch checklist.",
       "Foundational security engineering includes strong encryption for data in transit and at rest, granular role-based access control (RBAC), cryptographic verification for API and webhook callbacks, and immutable audit trails recording administrative and transactional actions.",
       "For organisations operating payment workflows, PCI DSS readiness engineering—such as strict network segmentation, minimising sensitive data exposure, disciplined secrets management, proactive system monitoring, and tested disaster recovery procedures—prepares infrastructure for formal assessment and sustained operational resilience.",
     ],
@@ -157,7 +157,7 @@ export const blogPosts: BlogPost[] = [
 
 export const blogCategories = [
   "All",
-  "Government Tech",
+  "Civic Tech",
   "FinTech & Payments",
   "Enterprise Software",
   "Digital Platforms",

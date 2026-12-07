@@ -20,7 +20,7 @@ import { motionProps, staggerProps } from "@/components/motion";
 export const metadata: Metadata = {
   title: "About Us | Technology & Digital Transformation",
   description:
-    "Learn about DT Solutions—a technology and digital transformation company specialising in government digitalisation, FinTech payment infrastructure, and enterprise software.",
+    "Learn about DT Solutions—a technology and digital transformation company specialising in public-sector digitalisation, FinTech payment infrastructure, and enterprise software.",
   alternates: {
     canonical: "https://dtsolutions.pk/about",
   },
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   const specializations = [
     {
-      title: "Government Digital Transformation",
-      desc: "Digital tax, fee, levy, and challan collection platforms, e-government applications, and citizen self-service portals.",
+      title: "Public Sector Digital Transformation",
+      desc: "Digital tax, fee, levy, and challan collection platforms, digital public-service applications, and citizen self-service portals.",
       icon: Landmark,
     },
     {
@@ -76,7 +76,7 @@ export default function AboutPage() {
       <Breadcrumb
         items={[{ label: "About Us" }]}
         title="Technology & Digital Transformation Built for Institutional Scale"
-        description="DT Solutions delivers enterprise technology, digital payment infrastructure and government transformation platforms that simplify complex operations and enable scalable digital services."
+        description="DT Solutions delivers enterprise technology, digital payment infrastructure and public-sector transformation platforms that simplify complex operations and enable scalable digital services."
       />
 
       {/* Corporate Profile & Core Focus */}
@@ -89,7 +89,7 @@ export default function AboutPage() {
               </span>
 
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#121c32] leading-tight">
-                Focused on Government Digitalisation,{" "}
+                Focused on Public-Sector Digitalisation,{" "}
                 <span className="text-[#5e6fb5]">
                   FinTech Infrastructure &amp; Enterprise Systems.
                 </span>
@@ -279,7 +279,7 @@ export default function AboutPage() {
                 Capability Briefs &amp; Technical Overviews
               </h3>
               <p className="text-sm text-muted leading-relaxed">
-                Government agencies, financial institutions, and enterprise procurement teams can request our corporate capability profile, vertical solution briefs, and B-Pay overview documentation.
+                Public-sector agencies, financial institutions, and enterprise procurement teams can request our corporate capability profile, vertical solution briefs, and B-Pay overview documentation.
               </p>
               <div className="pt-2">
                 <Link

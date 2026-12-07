@@ -55,10 +55,10 @@ export default function SingleBlogPost({ params }: BlogPostProps) {
   }
 
   const blogImages: Record<string, string> = {
-    "when-an-enterprise-actually-needs-custom-software": "/editech/1.jpg",
+    "when-an-enterprise-actually-needs-custom-software": "/editech/software.jpg",
     "how-structured-workflows-reduce-response-delays": "/editech/2.jpg",
     "dashboards-that-owners-actually-keep-checking": "/editech/3.jpg",
-    "ai-for-operations-teams-where-it-helps-and-where-it-doesnt": "/1.jpg",
+    "ai-for-operations-teams-where-it-helps-and-where-it-doesnt": "/ai.jpg",
     "website-credibility-fixes-that-matter-for-b2b-buyers": "/editech/2.jpg",
   };
 

@@ -88,7 +88,7 @@ export default function TechnologySecurityPage() {
               Foundational Security Practices Built Into Every Layer
             </h2>
             <p className="text-muted text-sm sm:text-base mt-4 leading-relaxed">
-              Security is treated as an architectural requirement from discovery through production operations across government, FinTech, and enterprise platforms.
+              Security is treated as an architectural requirement from discovery through production operations across public-sector, FinTech, and enterprise platforms.
             </p>
           </div>
 

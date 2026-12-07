@@ -16,7 +16,7 @@ import { motionProps, staggerProps } from "@/components/motion";
 export const metadata: Metadata = {
   title: "Our Partners | Strategic Technology & Payment Collaborations",
   description:
-    "Explore DT Solutions' collaborative delivery model, including our collaboration with PayFast on B-Pay Balochistan, and how we partner with government, FinTech, and enterprise institutions.",
+    "Explore DT Solutions' collaborative delivery model, including our collaboration with PayFast on B-Pay Balochistan, and how we partner with public-sector, FinTech, and enterprise institutions.",
   alternates: {
     canonical: "https://dtsolutions.pk/partners",
   },
@@ -26,7 +26,7 @@ export default function PartnersPage() {
   const dtRoles = [
     "Technology development and platform management",
     "Citizen-facing mobile application",
-    "Government department integrations",
+    "Departmental integrations",
     "Digital tax and fee collection modules",
     "Administrative dashboards and reporting",
     "Transaction tracking and reconciliation capabilities",
@@ -61,7 +61,7 @@ export default function PartnersPage() {
     <>
       <Breadcrumb
         items={[{ label: "Our Partners" }]}
-        title="Collaborative Delivery Across Government & Payment Ecosystems"
+        title="Collaborative Delivery Across Public-Sector & Payment Ecosystems"
         description="Complex digital transformation succeeds when specialised platform engineering aligns seamlessly with regulated payment infrastructure and institutional partners."
       />
 
@@ -77,7 +77,7 @@ export default function PartnersPage() {
                 Delivering B-Pay Balochistan in Collaboration With PayFast
               </h2>
               <p className="text-muted text-sm sm:text-base mt-4 leading-relaxed">
-                DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of government taxes, fees, levies, challans and other public-sector payments across Balochistan.
+                DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of provincial taxes, fees, levies, challans, and other public-sector payments across Balochistan.
               </p>
             </div>
 

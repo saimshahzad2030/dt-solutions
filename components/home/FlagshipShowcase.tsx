@@ -13,7 +13,7 @@ export function FlagshipShowcase() {
   const dtResponsibilities = [
     "Technology development and platform management",
     "Citizen-facing mobile application",
-    "Government department integrations",
+    "Departmental integrations",
     "Digital tax and fee collection modules",
     "Administrative dashboards and reporting",
     "Transaction tracking and reconciliation capabilities",
@@ -37,7 +37,7 @@ export function FlagshipShowcase() {
           {...motionProps({ preset: "fade-up", delay: 50 })}
         >
           <span className="font-heading text-xs sm:text-sm font-bold tracking-[0.2em] text-[#ee6196] uppercase block mb-3">
-            FLAGSHIP GOVERNMENT INITIATIVE
+            FLAGSHIP PUBLIC-SECTOR INITIATIVE
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-white leading-tight">
             B-Pay – Government of Balochistan
@@ -46,7 +46,7 @@ export function FlagshipShowcase() {
             Provincial Digital Payment &amp; Revenue Collection Platform
           </p>
           <p className="text-slate-300 text-sm sm:text-base mt-4 leading-relaxed">
-            DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of government taxes, fees, levies, challans and other public-sector payments across Balochistan.
+            DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of provincial taxes, fees, levies, challans, and other public-sector payments across Balochistan.
           </p>
         </div>
 

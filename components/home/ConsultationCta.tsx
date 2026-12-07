@@ -33,7 +33,7 @@ export function ConsultationCta() {
                 </h2>
 
                 <p className="text-slate-300 text-base leading-relaxed max-w-xl">
-                  Whether you represent a government department, financial institution, enterprise organisation, or prospective technology partner, share your objectives below and our team will follow up directly.
+                  Whether you represent a public-sector department, financial institution, enterprise organisation, or prospective technology partner, share your objectives below and our team will follow up directly.
                 </p>
 
                 <div className="pt-2">
@@ -89,7 +89,7 @@ export function ConsultationCta() {
                           Engagement Sectors
                         </span>
                         <span className="font-medium text-slate-200">
-                          Government, Financial Institutions, Enterprise Clients &amp; Partnerships
+                          Public Institutions, Financial Institutions, Enterprise Clients &amp; Partnerships
                         </span>
                       </div>
                     </div>

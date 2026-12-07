@@ -42,11 +42,11 @@ export function AboutIntro() {
             </span>
 
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#121c32] leading-tight">
-              Engineering Dependable Platforms for Government &amp; Enterprise Scale
+              Engineering Dependable Platforms for Public Sector &amp; Enterprise Scale
             </h2>
 
             <p className="text-muted text-base leading-relaxed">
-              DT Solutions is a technology and digital transformation company specialising in public-sector digitalisation, payment infrastructure, and enterprise software. We work with government institutions, financial ecosystem partners, and commercial organisations to modernise complex operational and revenue workflows.
+              DT Solutions is a technology and digital transformation company specialising in public-sector digitalisation, payment infrastructure, and enterprise software. We work with public institutions, financial ecosystem partners, and commercial organisations to modernise complex operational and revenue workflows.
             </p>
 
             {/* Two Side-by-Side Icon Boxes */}
@@ -62,7 +62,7 @@ export function AboutIntro() {
                   Institutional Domain Focus
                 </h4>
                 <p className="text-muted text-xs leading-relaxed">
-                  Purpose-built architectures for provincial tax and fee collection, e-government workflows, and multi-channel payment connectivity.
+                  Purpose-built architectures for provincial tax and fee collection, digital public-service workflows, and multi-channel payment connectivity.
                 </p>
               </div>
 

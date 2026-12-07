@@ -38,7 +38,7 @@ const projectNavItems = [
     color: "text-[#5e6fb5]",
   },
   {
-    title: "Government Digitisation",
+    title: "Institutional Digitisation",
     badge: "Public Sector",
     desc: "E-filing, role-based approvals, and auditable administrative workflows.",
     href: "/portfolio/institutional-digitization",

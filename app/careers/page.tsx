@@ -17,7 +17,7 @@ import { motionProps, staggerProps } from "@/components/motion";
 export const metadata: Metadata = {
   title: "Careers | Engineering & Digital Transformation Talent",
   description:
-    "Explore engineering disciplines and career opportunities at DT Solutions across government digital transformation, FinTech payment infrastructure, enterprise software, and security engineering.",
+    "Explore engineering disciplines and career opportunities at DT Solutions across public-sector digital transformation, FinTech payment infrastructure, enterprise software, and security engineering.",
   alternates: {
     canonical: "https://dtsolutions.pk/careers",
   },
@@ -52,7 +52,7 @@ export default function CareersPage() {
       <Breadcrumb
         items={[{ label: "Careers" }]}
         title="Build High-Impact Digital Infrastructure With DT Solutions"
-        description="We work on practical, mission-critical systems across government digitalisation, payment infrastructure, and enterprise software."
+        description="We work on practical, mission-critical systems across public-sector digitalisation, payment infrastructure, and enterprise software."
       />
 
       <section className="py-20 lg:py-28 bg-white">

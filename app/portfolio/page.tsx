@@ -9,7 +9,7 @@ import { ConsultationCta } from "@/components/home/ConsultationCta";
 export const metadata: Metadata = {
   title: "Our Projects | B-Pay Balochistan & Case Studies",
   description:
-    "Explore DT Solutions' flagship provincial digital payment platform B-Pay Balochistan (in collaboration with PayFast), government digitisation, payment infrastructure, and enterprise platforms.",
+    "Explore DT Solutions' flagship provincial digital payment platform B-Pay Balochistan (in collaboration with PayFast), institutional digitisation, payment infrastructure, and enterprise platforms.",
   alternates: {
     canonical: "https://dtsolutions.pk/portfolio",
   },
@@ -21,7 +21,7 @@ export default function PortfolioPage() {
       <Breadcrumb
         items={[{ label: "Our Projects" }]}
         title="Flagship Provincial Initiatives & Enterprise Case Studies"
-        description="A transparent overview of our public-sector digital payment delivery alongside anonymised engagements across government digitisation, payment integration, and enterprise platforms."
+        description="A transparent overview of our public-sector digital payment delivery alongside anonymised engagements across institutional digitisation, payment integration, and enterprise platforms."
       />
 
       {/* Flagship B-Pay Highlight */}

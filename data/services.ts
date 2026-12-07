@@ -22,22 +22,22 @@ export const servicesData: ServiceItem[] = [
     id: "vertical-1",
     slug: "government-digital-transformation",
     number: "01",
-    title: "Government Digital Transformation",
+    title: "Public Sector Digital Transformation",
     shortDesc:
-      "Public-sector revenue collection platforms, e-government applications, digital challan management, and citizen self-service portals.",
+      "Public-sector revenue collection platforms, digital public-service applications, digital challan management, and citizen self-service portals.",
     fullDesc:
-      "DT Solutions designs and engineers digital transformation platforms for provincial and public-sector institutions. We replace manual counter dependencies and paper-heavy processes with structured e-government applications, digital challan and levy systems, citizen portals, and unified revenue management platforms.",
+      "DT Solutions designs and engineers digital transformation platforms for provincial and public-sector institutions. We replace manual counter dependencies and paper-heavy processes with structured digital public-service applications, digital challan and levy systems, citizen portals, and unified revenue management platforms.",
     iconName: "Landmark",
-    badge: "Government Technology",
-    image: "/editech/11.png",
+    badge: "Civic Technology",
+    image: "/editech/public-sec.jpg",
     targetAudience:
-      "Provincial ministries, public authorities, municipal departments, and government agencies modernising tax, fee, levy, and citizen service delivery.",
+      "Provincial ministries, public authorities, municipal departments, and public institutions modernising tax, fee, levy, and citizen service delivery.",
     capabilities: [
-      "Government tax and fee collection platforms",
-      "E-Government applications",
+      "Provincial tax and fee collection platforms",
+      "Digital public-service applications",
       "Digital challan and levy management",
       "Citizen portals and self-service applications",
-      "Government revenue management systems",
+      "Public-sector revenue management systems",
     ],
     deliverables: [
       "Digital tax, fee, levy, and challan generation and collection modules",
@@ -60,7 +60,7 @@ export const servicesData: ServiceItem[] = [
     technologies: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "REST APIs", "Docker"],
     faqs: [
       {
-        question: "How does DT Solutions approach multi-department government integrations?",
+        question: "How does DT Solutions approach multi-department public-sector integrations?",
         answer:
           "We design modular integration layers with standardised API contracts so individual departments—such as excise, revenue, or transport—can onboard in structured phases without disrupting existing operations.",
       },
@@ -79,12 +79,12 @@ export const servicesData: ServiceItem[] = [
     shortDesc:
       "Payment gateway integrations, provincial payment switches, Raast, 1LINK and 1BILL connectivity, bank and wallet rails, and reconciliation systems.",
     fullDesc:
-      "We engineer reliable payment infrastructure and financial integration layers for government initiatives, financial institutions, and high-volume enterprises. Our work spans payment gateway integration, provincial payment switch engineering, Raast, 1LINK and 1BILL connectivity, bank and digital wallet integrations, and automated settlement reconciliation.",
+      "We engineer reliable payment infrastructure and financial integration layers for public-sector initiatives, financial institutions, and high-volume enterprises. Our work spans payment gateway integration, provincial payment switch engineering, Raast, 1LINK and 1BILL connectivity, bank and digital wallet integrations, and automated settlement reconciliation.",
     iconName: "CreditCard",
     badge: "FinTech Infrastructure",
-    image: "/editech/12.jpg",
+    image: "/editech/fintech.jpg",
     targetAudience:
-      "Government collection programs, financial institutions, payment aggregators, utilities, and commercial enterprises managing multi-channel digital collections.",
+      "Public-sector collection programs, financial institutions, payment aggregators, utilities, and commercial enterprises managing multi-channel digital collections.",
     capabilities: [
       "Payment gateway integration",
       "Provincial payment switches",
@@ -189,7 +189,7 @@ export const servicesData: ServiceItem[] = [
       "We architect and deliver modern customer-facing digital products built for usability, scale, and brand consistency. Our capabilities cover mobile application development, enterprise web applications, white-label digital platforms, customer engagement ecosystems, and loyalty and rewards solutions.",
     iconName: "Smartphone",
     badge: "Digital Platforms",
-    image: "/editech/14.jpg",
+    image: "/editech/digital.jpg",
     targetAudience:
       "Enterprises, financial institutions, consumer brands, and public-service programmes launching scalable mobile, web, and white-label digital channels.",
     capabilities: [
@@ -239,12 +239,12 @@ export const servicesData: ServiceItem[] = [
     shortDesc:
       "API development and integration, cloud infrastructure, cybersecurity implementation, PCI DSS readiness engineering, and system monitoring.",
     fullDesc:
-      "Mission-critical government and financial platforms demand resilient foundations. DT Solutions delivers API engineering, cloud infrastructure architecture, cybersecurity implementation, PCI DSS readiness and security engineering, and structured system monitoring and maintenance.",
+      "Mission-critical public-sector and financial platforms demand resilient foundations. DT Solutions delivers API engineering, cloud infrastructure architecture, cybersecurity implementation, PCI DSS readiness and security engineering, and structured system monitoring and maintenance.",
     iconName: "ShieldCheck",
     badge: "Infrastructure & Security",
-    image: "/editech/15.jpg",
+    image: "/editech/security.jpg",
     targetAudience:
-      "Government bodies, FinTech operators, and enterprise IT leaders strengthening system resilience, API interoperability, and security posture.",
+      "Public institutions, FinTech operators, and enterprise IT leaders strengthening system resilience, API interoperability, and security posture.",
     capabilities: [
       "API development and integration",
       "Cloud infrastructure",

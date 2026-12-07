@@ -16,7 +16,7 @@ interface MobileMenuProps {
 const mobileProjectLinks = [
   { label: "B-Pay Balochistan", href: "/portfolio/B-Pay-balochistan" },
   { label: "Payment Gateway & Integrations", href: "/portfolio/multi-bank-fintech-switch" },
-  { label: "Government Digitisation", href: "/portfolio/institutional-digitization" },
+  { label: "Institutional Digitisation", href: "/portfolio/institutional-digitization" },
   { label: "Enterprise Platforms", href: "/portfolio/enterprise-operations-portal" },
 ];
 

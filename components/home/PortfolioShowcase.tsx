@@ -45,7 +45,7 @@ export function PortfolioShowcase() {
 
           <div className="lg:col-span-5 space-y-4 lg:text-right" {...motionProps({ preset: "fade-up", delay: 150 })}>
             <p className="text-muted text-sm sm:text-base leading-relaxed">
-              Highlighting our provincial payment infrastructure delivery alongside anonymised engagements across government digitisation, FinTech integration, and enterprise platforms.
+              Highlighting our provincial payment infrastructure delivery alongside anonymised engagements across institutional digitisation, FinTech integration, and enterprise platforms.
             </p>
 
             {/* Filter Tabs */}

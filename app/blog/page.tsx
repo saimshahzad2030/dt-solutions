@@ -9,9 +9,9 @@ import { blogPosts } from "@/data/blog";
 import { motionProps, staggerProps } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Insights | Government Technology, FinTech & Enterprise Engineering",
+  title: "Insights | Civic Technology, FinTech & Enterprise Engineering",
   description:
-    "Engineering perspectives from DT Solutions on government digital transformation, payment infrastructure, enterprise software architecture, and security engineering.",
+    "Engineering perspectives from DT Solutions on public-sector digital transformation, payment infrastructure, enterprise software architecture, and security engineering.",
   alternates: {
     canonical: "https://dtsolutions.pk/blog",
   },
