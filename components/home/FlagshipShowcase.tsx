@@ -40,7 +40,7 @@ export function FlagshipShowcase() {
             FLAGSHIP PUBLIC-SECTOR INITIATIVE
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-white leading-tight">
-            B-Pay – Government of Balochistan
+            B-Pay – step towards Digital Balochistan
           </h2>
           <p className="font-heading text-base sm:text-lg font-semibold text-[#f78da7] mt-2">
             Provincial Digital Payment &amp; Revenue Collection Platform
@@ -64,7 +64,7 @@ export function FlagshipShowcase() {
                   Active Delivery
                 </span>
                 <span className="px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-slate-300">
-                  Provincial Public Sector
+                  Institutional Digital Solutions
                 </span>
                 <span className="px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-slate-300">
                   In Collaboration with PayFast

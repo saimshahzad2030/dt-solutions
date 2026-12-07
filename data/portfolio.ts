@@ -34,11 +34,11 @@ export const portfolioData: PortfolioItem[] = [
   {
     id: "B-Pay-balochistan",
     slug: "B-Pay-balochistan",
-    title: "B-Pay – Government of Balochistan",
+    title: "B-Pay –  Balochistan",
     subtitle: "Digital Payments & Revenue Management Platform",
     category: "Digital Transformation",
     badge: "Flagship Initiative",
-    client: "Government of Balochistan (in collaboration with PayFast)",
+    client: "Balochistan digital Administration (in collaboration with PayFast)",
     isAnonymised: false,
     coverage: "Balochistan, Pakistan",
     timeline: "Active Delivery (Phased Rollout)",

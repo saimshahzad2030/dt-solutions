@@ -29,7 +29,7 @@ export function AboutIntro() {
                 {...motionProps({ preset: "scale-in", delay: 300 })}
               >
                 <span className="font-heading text-xs font-bold uppercase tracking-wider block mt-1">
-                  Public Sector, FinTech &amp; Enterprise Engineering
+                  FinTech &amp; Enterprise Engineering
                 </span>
               </div>
             </div>
@@ -42,7 +42,7 @@ export function AboutIntro() {
             </span>
 
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#121c32] leading-tight">
-              Engineering Dependable Platforms for Public Sector &amp; Enterprise Scale
+              Engineering Dependable Platforms for Enterprise Scale
             </h2>
 
             <p className="text-muted text-base leading-relaxed">

@@ -15,8 +15,8 @@ export function ContactForm({ defaultService, defaultInquiryType }: ContactFormP
     organisation: "",
     email: "",
     phone: "",
-    inquiryType: defaultInquiryType || "Public Sector / Institutional",
-    service: defaultService || "Public Sector Digital Transformation",
+    inquiryType: defaultInquiryType || " Institutional",
+    service: defaultService || "Digital Transformation",
     message: "",
   });
 
@@ -71,8 +71,8 @@ export function ContactForm({ defaultService, defaultInquiryType }: ContactFormP
               organisation: "",
               email: "",
               phone: "",
-              inquiryType: defaultInquiryType || "Public Sector / Institutional",
-              service: defaultService || "Public Sector Digital Transformation",
+              inquiryType: defaultInquiryType || " Institutional",
+              service: defaultService || " Digital Transformation",
               message: "",
             });
           }}
@@ -182,7 +182,6 @@ export function ContactForm({ defaultService, defaultInquiryType }: ContactFormP
               onChange={handleChange}
               className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all text-slate-900 text-sm bg-slate-50/50"
             >
-              <option value="Public Sector / Institutional">Public Sector / Institutional</option>
               <option value="Financial Institution / FinTech">Financial Institution / FinTech</option>
               <option value="Enterprise Client">Enterprise Client</option>
               <option value="Strategic Partnership">Strategic Partnership</option>
@@ -205,7 +204,6 @@ export function ContactForm({ defaultService, defaultInquiryType }: ContactFormP
               onChange={handleChange}
               className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all text-slate-900 text-sm bg-slate-50/50"
             >
-              <option value="Public Sector Digital Transformation">Public Sector Digital Transformation</option>
               <option value="FinTech & Payment Infrastructure">FinTech &amp; Payment Infrastructure</option>
               <option value="Enterprise Software Solutions">Enterprise Software Solutions</option>
               <option value="Digital Platforms & Applications">Digital Platforms &amp; Applications</option>

@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         url: "/images/orbit-glass.jpg",
         width: 1200,
         height: 630,
-        alt: "DT Solutions - Public Sector Technology, FinTech & Enterprise Systems",
+        alt: "DT Solutions - 	Digital Transformation, FinTech & Enterprise Systems",
       },
     ],
   },

@@ -58,7 +58,7 @@ export default function ContactPage() {
   const inquiryTracks = [
     {
       icon: Landmark,
-      title: "Public Sector & Institutions",
+      title: "Public Institutions",
       desc: "Provincial tax, fee, challan, and digital public-service initiatives.",
     },
     {

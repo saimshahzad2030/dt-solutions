@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   const specializations = [
     {
-      title: "Public Sector Digital Transformation",
+      title: "Digital Transformation",
       desc: "Digital tax, fee, levy, and challan collection platforms, digital public-service applications, and citizen self-service portals.",
       icon: Landmark,
     },
@@ -52,9 +52,9 @@ export default function AboutPage() {
 
   const strategicPillars = [
     {
-      period: "Public Sector",
+      period: "Availed Services",
       title: "Modernising Institutional Revenue & Citizen Services",
-      desc: "We partner with public-sector institutions to replace manual cash counters and fragmented paper processes with transparent, auditable digital platforms—including B-Pay for the Government of Balochistan in collaboration with PayFast.",
+      desc: "We partner with public-sector institutions to replace manual cash counters and fragmented paper processes with transparent, auditable digital platforms—including B-Pay for the  Balochistan in collaboration with PayFast.",
       img: "/editech/4.jpg",
     },
     {

@@ -301,8 +301,8 @@ export function Hero() {
     },
     {
       subtitle: "FLAGSHIP PROVINCIAL PLATFORM",
-      titlePart1: "B-Pay – Government of",
-      titlePart2: "Balochistan",
+      titlePart1: "B-Pay – Step towards",
+      titlePart2: "Digital Balochistan",
       description:
         "DT Solutions, in collaboration with PayFast, is delivering B-Pay, a digital payment platform designed to transform the collection of provincial taxes, fees, levies, challans, and other public-sector payments across Balochistan.",
       buttonText: "Explore B-Pay",
@@ -660,8 +660,8 @@ export function Hero() {
             onClick={() => setCurrentSlide(idx)}
             aria-label={`Go to slide ${idx + 1}`}
             className={`h-2.5 rounded-full transition-all duration-300 ${currentSlide === idx
-                ? "w-8 bg-[#ee6196]"
-                : "w-2.5 bg-slate-300 hover:bg-slate-400"
+              ? "w-8 bg-[#ee6196]"
+              : "w-2.5 bg-slate-300 hover:bg-slate-400"
               }`}
           />
         ))}

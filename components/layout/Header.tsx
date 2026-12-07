@@ -39,7 +39,7 @@ const projectNavItems = [
   },
   {
     title: "Institutional Digitisation",
-    badge: "Public Sector",
+    badge: "Institutional Solutions",
     desc: "E-filing, role-based approvals, and auditable administrative workflows.",
     href: "/portfolio/institutional-digitization",
     icon: Building2,
@@ -113,11 +113,10 @@ export function Header() {
   return (
     <>
       <header
-        className={`sticky top-0 z-40 w-full transition-colors duration-200 ${
-          scrolled
+        className={`sticky top-0 z-40 w-full transition-colors duration-200 ${scrolled
             ? "bg-white/95 backdrop-blur-md shadow-[0_4px_25px_rgba(7,19,43,0.08)] py-3.5"
             : "bg-white py-3.5 border-b border-slate-100"
-        }`}
+          }`}
       >
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-4">
@@ -153,17 +152,15 @@ export function Header() {
                       <Link
                         href={link.href}
                         onFocus={() => setOpenDropdown("solutions")}
-                        className={`inline-flex items-center gap-1 px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${
-                          isActive
+                        className={`inline-flex items-center gap-1 px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${isActive
                             ? "text-[#5e6fb5]"
                             : "text-[#212529] hover:text-[#5e6fb5]"
-                        }`}
+                          }`}
                       >
                         <span>{link.name}</span>
                         <ChevronDown
-                          className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                            isOpen ? "rotate-180 text-[#5e6fb5]" : "text-slate-400"
-                          }`}
+                          className={`w-3.5 h-3.5 transition-transform duration-200 ${isOpen ? "rotate-180 text-[#5e6fb5]" : "text-slate-400"
+                            }`}
                         />
                       </Link>
 
@@ -228,17 +225,15 @@ export function Header() {
                       <Link
                         href={link.href}
                         onFocus={() => setOpenDropdown("projects")}
-                        className={`inline-flex items-center gap-1 px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${
-                          isActive
+                        className={`inline-flex items-center gap-1 px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${isActive
                             ? "text-[#5e6fb5]"
                             : "text-[#212529] hover:text-[#5e6fb5]"
-                        }`}
+                          }`}
                       >
                         <span>{link.name}</span>
                         <ChevronDown
-                          className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                            isOpen ? "rotate-180 text-[#5e6fb5]" : "text-slate-400"
-                          }`}
+                          className={`w-3.5 h-3.5 transition-transform duration-200 ${isOpen ? "rotate-180 text-[#5e6fb5]" : "text-slate-400"
+                            }`}
                         />
                       </Link>
 
@@ -298,11 +293,10 @@ export function Header() {
                   <Link
                     key={link.name}
                     href={link.href}
-                    className={`px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${
-                      isActive
+                    className={`px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-heading font-semibold uppercase tracking-wide whitespace-nowrap transition-colors ${isActive
                         ? "text-[#5e6fb5]"
                         : "text-[#212529] hover:text-[#5e6fb5]"
-                    }`}
+                      }`}
                   >
                     {link.name}
                   </Link>

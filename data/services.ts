@@ -21,7 +21,7 @@ export interface ServiceItem {
 export const servicesData: ServiceItem[] = [
   {
     id: "vertical-1",
-    slug: "government-digital-transformation",
+    slug: "digital-transformation",
     number: "01",
     title: "Digital Transformation & Revenue Platforms",
     shortDesc:

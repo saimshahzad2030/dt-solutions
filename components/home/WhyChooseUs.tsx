@@ -7,7 +7,7 @@ export function WhyChooseUs() {
     {
       num: "01",
       icon: Landmark,
-      title: "Public Sector Technology",
+      title: "	Digital Transformation",
       desc: "Digital challan, tax, and fee collection platforms paired with citizen self-service portals and departmental reporting consoles.",
     },
     {
