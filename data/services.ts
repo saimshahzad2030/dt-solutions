@@ -17,57 +17,58 @@ export interface ServiceItem {
   faqs: { question: string; answer: string }[];
 }
 
+
 export const servicesData: ServiceItem[] = [
   {
     id: "vertical-1",
     slug: "government-digital-transformation",
     number: "01",
-    title: "Public Sector Digital Transformation",
+    title: "Digital Transformation & Revenue Platforms",
     shortDesc:
-      "Public-sector revenue collection platforms, digital public-service applications, digital challan management, and citizen self-service portals.",
+      "Digital revenue management, payment collection platforms, workflow digitisation, self-service applications, and integrated service delivery systems.",
     fullDesc:
-      "DT Solutions designs and engineers digital transformation platforms for provincial and public-sector institutions. We replace manual counter dependencies and paper-heavy processes with structured digital public-service applications, digital challan and levy systems, citizen portals, and unified revenue management platforms.",
+      "DT Solutions designs and engineers digital platforms that modernise complex operational and revenue management processes. We replace manual workflows and fragmented systems with integrated applications, digital payment and collection modules, self-service portals, and centralised management platforms that improve efficiency, transparency, and operational visibility across organisations.",
     iconName: "Landmark",
-    badge: "Civic Technology",
+    badge: "Digital Transformation",
     image: "/editech/public-sec.jpg",
     targetAudience:
-      "Provincial ministries, public authorities, municipal departments, and public institutions modernising tax, fee, levy, and citizen service delivery.",
+      "Enterprises, financial organisations, service providers, utilities, institutions, and public authorities modernising revenue operations, payment collection, and digital service delivery.",
     capabilities: [
-      "Provincial tax and fee collection platforms",
-      "Digital public-service applications",
-      "Digital challan and levy management",
-      "Citizen portals and self-service applications",
-      "Public-sector revenue management systems",
+      "Digital revenue and fee collection platforms",
+      "Business and service delivery applications",
+      "Digital billing and payment management",
+      "Customer and user self-service portals",
+      "Revenue management and reporting systems",
     ],
     deliverables: [
-      "Digital tax, fee, levy, and challan generation and collection modules",
-      "Citizen-facing web portals and mobile self-service applications",
-      "Departmental integration adapters and unified administrative consoles",
-      "Revenue tracking, treasury reporting, and reconciliation dashboards",
+      "Digital billing, fee, levy, and payment generation and collection modules",
+      "Customer-facing web portals and mobile self-service applications",
+      "System integration adapters and unified administrative consoles",
+      "Revenue tracking, financial reporting, and reconciliation dashboards",
     ],
     outcomes: [
-      "Transparent, auditable digital alternatives to manual cash counters",
-      "Improved convenience for citizens accessing public-sector services online",
-      "Structured departmental reporting and consolidated revenue visibility",
+      "Reliable digital alternatives to manual and paper-based processes",
+      "Improved user convenience through accessible online services",
+      "Structured operational reporting and consolidated revenue visibility",
     ],
     features: [
-      "Multi-department onboarding architecture with strict institutional isolation",
-      "Granular role-based access control (RBAC) for departmental officers and auditors",
+      "Modular onboarding architecture supporting multiple business units and organisations",
+      "Granular role-based access control (RBAC) for operational teams and auditors",
       "Tamper-evident audit trails and verifiable digital payment receipts",
       "Integration readiness with national payment rails and licensed payment gateways",
-      "Accessible, mobile-responsive interfaces engineered for broad citizen reach",
+      "Accessible, mobile-responsive interfaces designed for diverse user audiences",
     ],
     technologies: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "REST APIs", "Docker"],
     faqs: [
       {
-        question: "How does DT Solutions approach multi-department public-sector integrations?",
+        question: "How does DT Solutions approach complex multi-department integrations?",
         answer:
-          "We design modular integration layers with standardised API contracts so individual departments—such as excise, revenue, or transport—can onboard in structured phases without disrupting existing operations.",
+          "We design modular integration layers with standardised API contracts so business units, departments, and partner organisations can connect in structured phases without disrupting existing operations.",
       },
       {
-        question: "Can citizen portals support both web and mobile access?",
+        question: "Can digital service platforms support both web and mobile access?",
         answer:
-          "Yes. Our public-sector platforms are engineered with responsive web portals and companion mobile applications so citizens can generate challans, track status, and complete payments across devices.",
+          "Yes. Our platforms can include responsive web portals and companion mobile applications, enabling users to access services, track requests, generate payment references, and complete transactions across devices.",
       },
     ],
   },
@@ -77,17 +78,17 @@ export const servicesData: ServiceItem[] = [
     number: "02",
     title: "FinTech & Payment Infrastructure",
     shortDesc:
-      "Payment gateway integrations, provincial payment switches, Raast, 1LINK and 1BILL connectivity, bank and wallet rails, and reconciliation systems.",
+      "Payment gateway integrations, enterprise payment switches, Raast, 1LINK and 1BILL connectivity, banking and wallet integrations, and reconciliation systems.",
     fullDesc:
-      "We engineer reliable payment infrastructure and financial integration layers for public-sector initiatives, financial institutions, and high-volume enterprises. Our work spans payment gateway integration, provincial payment switch engineering, Raast, 1LINK and 1BILL connectivity, bank and digital wallet integrations, and automated settlement reconciliation.",
+      "We engineer reliable payment infrastructure and financial integration layers for enterprises, financial institutions, FinTech companies, commercial platforms, and public-sector initiatives. Our work spans payment gateway integration, enterprise payment switch engineering, Raast, 1LINK and 1BILL connectivity, bank and digital wallet integrations, and automated settlement reconciliation.",
     iconName: "CreditCard",
     badge: "FinTech Infrastructure",
     image: "/editech/fintech.jpg",
     targetAudience:
-      "Public-sector collection programs, financial institutions, payment aggregators, utilities, and commercial enterprises managing multi-channel digital collections.",
+      "Enterprises, financial institutions, payment aggregators, utilities, digital platforms, and organisations managing multi-channel payment acceptance and collections.",
     capabilities: [
       "Payment gateway integration",
-      "Provincial payment switches",
+      "Enterprise payment switch engineering",
       "Raast, 1LINK and 1BILL integration",
       "Digital payment collection",
       "Bank and wallet integrations",
@@ -101,8 +102,8 @@ export const servicesData: ServiceItem[] = [
     ],
     outcomes: [
       "Unified multi-channel payment acceptance across banking and wallet rails",
-      "Clear, auditable transaction ledgers that simplify accounting reconciliation",
-      "Structured separation between platform application logic and payment gateway processing",
+      "Clear, auditable transaction ledgers that simplify financial reconciliation",
+      "Structured separation between platform application logic and payment processing",
     ],
     features: [
       "Idempotent transaction processing to guard against duplicate postings",
@@ -116,12 +117,12 @@ export const servicesData: ServiceItem[] = [
       {
         question: "Which national and commercial payment rails can DT Solutions integrate?",
         answer:
-          "We engineer integrations for Raast, 1LINK, 1BILL, licensed payment gateways (including consortium delivery alongside PayFast), commercial bank APIs, and digital wallets according to project licensing and operational agreements.",
+          "We engineer integrations for Raast, 1LINK, 1BILL, licensed payment gateways, commercial bank APIs, and digital wallets according to project licensing, technical requirements, and operational agreements.",
       },
       {
         question: "How is transaction reconciliation handled across multiple payment channels?",
         answer:
-          "Our platforms maintain structured transaction ledgers that match payment callbacks against gateway settlement reports, surfacing exceptions clearly for finance and audit teams.",
+          "Our platforms maintain structured transaction ledgers that match payment callbacks against gateway settlement reports, surfacing discrepancies and exceptions clearly for finance and audit teams.",
       },
     ],
   },
@@ -129,16 +130,16 @@ export const servicesData: ServiceItem[] = [
     id: "vertical-3",
     slug: "enterprise-software-solutions",
     number: "03",
-    title: "Enterprise Software Solutions",
+    title: "Enterprise Software & Business Systems",
     shortDesc:
-      "ERP and CRM systems, workflow and process automation, business intelligence dashboards, enterprise portals, and custom software development.",
+      "ERP and CRM systems, workflow automation, business intelligence dashboards, enterprise portals, and tailored software engineering.",
     fullDesc:
-      "We build dependable internal software tailored to complex organisational operations. From ERP and CRM modules to workflow and process automation (including targeted AI-assisted workflows as a supporting capability), business intelligence dashboards, and enterprise portals, our software eliminates fragmented spreadsheets and strengthens operational visibility.",
+      "We build dependable software tailored to complex business and organisational operations. From ERP and CRM modules to workflow automation, business intelligence dashboards, and enterprise portals, our solutions consolidate fragmented systems, streamline processes, and strengthen operational visibility. We also apply targeted AI-assisted capabilities where they deliver practical value while preserving appropriate human oversight.",
     iconName: "Code2",
     badge: "Enterprise Solutions",
     image: "/editech/13.png",
     targetAudience:
-      "Mid-market and large enterprises, logistics groups, service organisations, and multi-branch institutions streamlining core internal operations.",
+      "Growing businesses, mid-market and large enterprises, logistics companies, professional services organisations, and multi-branch operations modernising internal systems.",
     capabilities: [
       "ERP and CRM systems",
       "Workflow and process automation",
@@ -154,14 +155,14 @@ export const servicesData: ServiceItem[] = [
     ],
     outcomes: [
       "Unified operational data replacing disconnected spreadsheets and email chains",
-      "Clearer management visibility into departmental performance and bottlenecks",
-      "Software shaped around actual governance rules rather than rigid workarounds",
+      "Clearer management visibility into business performance and operational bottlenecks",
+      "Software shaped around real business processes rather than rigid workarounds",
     ],
     features: [
-      "Role-based access control (RBAC) aligned with departmental hierarchies",
-      "Auditable approval workflows and full change history logging",
+      "Role-based access control (RBAC) aligned with organisational responsibilities",
+      "Auditable approval workflows and comprehensive change history logging",
       "Interactive BI reporting with filtering and structured CSV/PDF exports",
-      "Supporting workflow automation and intelligent document triage where appropriate",
+      "Workflow automation and intelligent document triage where appropriate",
       "Clean API interfaces for connecting existing accounting and operational tools",
     ],
     technologies: ["Next.js", "React", "TypeScript", "Node.js", "Python", "PostgreSQL"],
@@ -169,12 +170,12 @@ export const servicesData: ServiceItem[] = [
       {
         question: "Can DT Solutions integrate custom enterprise software with our existing ERP or accounting tools?",
         answer:
-          "Yes. We design clean API middleware and data synchronisation adapters so new operational portals and BI dashboards work seamlessly alongside your existing systems.",
+          "Yes. We design clean API middleware and data synchronisation adapters so new operational portals and BI dashboards work alongside your existing systems and business applications.",
       },
       {
         question: "Who retains ownership of custom-built software?",
         answer:
-          "Intellectual property and source code ownership terms are defined clearly in each client agreement, with full handover documentation provided upon delivery.",
+          "Intellectual property and source code ownership terms are clearly defined in each client agreement, with appropriate handover documentation provided according to the agreed delivery scope.",
       },
     ],
   },
@@ -184,14 +185,14 @@ export const servicesData: ServiceItem[] = [
     number: "04",
     title: "Digital Platforms & Applications",
     shortDesc:
-      "Mobile and web application development, white-label digital platforms, customer engagement platforms, and loyalty and rewards solutions.",
+      "Mobile and web application development, white-label platforms, customer engagement solutions, and loyalty and rewards applications.",
     fullDesc:
-      "We architect and deliver modern customer-facing digital products built for usability, scale, and brand consistency. Our capabilities cover mobile application development, enterprise web applications, white-label digital platforms, customer engagement ecosystems, and loyalty and rewards solutions.",
+      "We architect and deliver modern digital products built for usability, scale, and brand consistency. Our capabilities cover mobile application development, enterprise web applications, white-label digital platforms, customer engagement ecosystems, and loyalty and rewards solutions that help organisations launch and evolve connected digital experiences.",
     iconName: "Smartphone",
     badge: "Digital Platforms",
     image: "/editech/digital.jpg",
     targetAudience:
-      "Enterprises, financial institutions, consumer brands, and public-service programmes launching scalable mobile, web, and white-label digital channels.",
+      "Enterprises, financial organisations, consumer brands, startups, and service providers launching scalable mobile, web, and white-label digital products.",
     capabilities: [
       "Mobile application development",
       "Web application development",
@@ -203,7 +204,7 @@ export const servicesData: ServiceItem[] = [
       "Cross-platform and native mobile applications with responsive companion web portals",
       "Configurable white-label platform architectures supporting multi-tenant branding",
       "Customer engagement, notification, and loyalty/rewards management modules",
-      "Performance-optimised corporate web applications and digital self-service journeys",
+      "Performance-optimised web applications and digital self-service journeys",
     ],
     outcomes: [
       "Consistent, intuitive user experiences across mobile and web touchpoints",
@@ -215,7 +216,7 @@ export const servicesData: ServiceItem[] = [
       "Clean responsive interfaces built for desktop, tablet, and mobile accessibility",
       "Structured onboarding, profile management, and transactional history views",
       "Configurable engagement rules, digital notifications, and rewards tracking",
-      "Supporting corporate web development and technical SEO engineering",
+      "Corporate web development and technical SEO engineering",
     ],
     technologies: ["React", "Next.js", "React Native / Flutter", "TypeScript", "Tailwind CSS", "Node.js"],
     faqs: [
@@ -239,12 +240,12 @@ export const servicesData: ServiceItem[] = [
     shortDesc:
       "API development and integration, cloud infrastructure, cybersecurity implementation, PCI DSS readiness engineering, and system monitoring.",
     fullDesc:
-      "Mission-critical public-sector and financial platforms demand resilient foundations. DT Solutions delivers API engineering, cloud infrastructure architecture, cybersecurity implementation, PCI DSS readiness and security engineering, and structured system monitoring and maintenance.",
+      "Mission-critical enterprise, financial, and digital platforms demand resilient foundations. DT Solutions delivers API engineering, cloud infrastructure architecture, cybersecurity implementation, PCI DSS readiness and security engineering, and structured system monitoring and maintenance to help organisations build and operate dependable technology.",
     iconName: "ShieldCheck",
     badge: "Infrastructure & Security",
     image: "/editech/security.jpg",
     targetAudience:
-      "Public institutions, FinTech operators, and enterprise IT leaders strengthening system resilience, API interoperability, and security posture.",
+      "Enterprise IT teams, FinTech operators, financial organisations, digital businesses, and institutions strengthening system resilience, API interoperability, and security posture.",
     capabilities: [
       "API development and integration",
       "Cloud infrastructure",
@@ -261,12 +262,12 @@ export const servicesData: ServiceItem[] = [
     outcomes: [
       "Dependable interoperability between internal databases, banking rails, and partner systems",
       "Stronger security posture built on defence-in-depth engineering practices",
-      "Proactive observability and structured maintenance reducing operational risk",
+      "Proactive observability and structured maintenance that reduce operational risk",
     ],
     features: [
       "Encryption in transit (TLS) and at rest alongside strict secrets management",
       "Granular role-based access control (RBAC) and immutable security audit trails",
-      "PCI DSS readiness engineering (architecture hardening without claiming formal certification)",
+      "PCI DSS readiness engineering without implying formal certification",
       "Containerised CI/CD pipelines, health monitoring, and structured incident response workflows",
       "Scheduled dependency patching, database tuning, and backup verification",
     ],
@@ -275,7 +276,7 @@ export const servicesData: ServiceItem[] = [
       {
         question: "What does PCI DSS readiness and security engineering involve?",
         answer:
-          "We design and harden platform architectures in alignment with PCI DSS security engineering principles—including network segmentation, data minimisation, access controls, encryption, and audit logging—to prepare systems for formal third-party assessment where required.",
+          "We design and harden platform architectures in alignment with PCI DSS security engineering principles—including network segmentation, data minimisation, access controls, encryption, and audit logging—to support preparation for formal third-party assessment where required.",
       },
       {
         question: "Do you provide ongoing system monitoring and post-launch maintenance?",
